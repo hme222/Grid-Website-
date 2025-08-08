@@ -1,0 +1,86 @@
+*, *::before, *::after { 
+	box-sizing: border-box;
+}
+html {
+	-moz-text-size-adjust: 100%;
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+body {
+	font-family: sans-serif;
+	margin: 0;
+}
+img {
+	max-width: 100%;
+	vertical-align: bottom;
+}
+.navbar {
+	display: flex;
+	flex-wrap: wrap;
+	border: 8px solid gray;
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+	margin-bottom: 20px;
+}
+.navbar li {
+	color: white;
+	padding: 10px;
+}
+.navbar .logo {
+	background: #0db8e8;
+}
+.navbar .excursions {
+	background: #0978e2;
+}
+.navbar .about {
+	background: #0000d5;
+}
+.navbar .contact {
+	background: #9700da;
+}
+.navbar .signup {
+	background: #dc00d4;
+}
+footer {
+	border: 8px solid gray;
+	margin-top: 20px;
+}
+footer div {
+	border: 2px solid red;
+	padding: 10px;
+}
+
+@media (max-width: 570px) {
+	.navbar .logo {
+		flex-basis: 100%
+	}
+	.navbar li {
+		flex-grow: 1;
+		flex-basis: 50%;
+		text-align: center; 
+	}
+}
+
+@media (min-width: 415px) and (max-width: 570px) {
+	.navbar li {
+		flex-basis: 25%;
+	}
+}
+
+
+@media (min-width: 571px) {
+	.navbar .logo {
+		margin-right: auto;
+	}
+	footer {
+		display: flex;
+	}
+	footer .copyright {
+		flex-grow: 1;
+		text-align: center;
+	}
+	footer .social {
+		flex-grow: 0;
+	}
+}
